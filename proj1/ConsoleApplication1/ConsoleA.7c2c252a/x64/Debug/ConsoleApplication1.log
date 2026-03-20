@@ -1,0 +1,3 @@
+﻿cl : command line  warning D9025: overriding '/openmp' with '/openmp:llvm'
+  ConsoleApplication1.cpp
+  ConsoleApplication1.vcxproj -> C:\laboratorni6semestr\parelel\proj1\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe

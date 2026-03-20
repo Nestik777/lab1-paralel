@@ -1,0 +1,14 @@
+Matrix size: 100
+Sequential time: 0.0348098
+
+=== PARALLEL FOR ===
+Threads: 1 Time: 0.0217364 Speedup: 1.60145 Efficiency: 1.60145
+Threads: 2 Time: 0.0108685 Speedup: 3.20282 Efficiency: 1.60141
+Threads: 4 Time: 0.010519 Speedup: 3.30923 Efficiency: 0.827308
+Threads: 8 Time: 0.0111841 Speedup: 3.11244 Efficiency: 0.389055
+
+=== TASK ===
+Threads: 1 Time: 0.0367029 Speedup: 0.948421 Efficiency: 0.948421
+Threads: 2 Time: 0.019424 Speedup: 1.7921 Efficiency: 0.896051
+Threads: 4 Time: 0.0097245 Speedup: 3.5796 Efficiency: 0.894899
+Threads: 8 Time: 0.0068767 Speedup: 5.06199 Efficiency: 0.632749
